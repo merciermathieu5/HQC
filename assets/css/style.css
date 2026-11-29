@@ -138,6 +138,10 @@ html, body {
   border-color: var(--color-text-on-ink);
   color: #fff;
 }
+/* Bouton de dépôt de documents : placé à gauche de la console admin */
+.depot-link + .admin-link {
+  margin-left: 0;
+}
 
 /* === FRISE CHRONOLOGIQUE (navigation principale, élément signature) === */
 .periodes-rail {
